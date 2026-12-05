@@ -20,7 +20,7 @@ public class BackTraking {
             }
             System.out.println();
             
-         h}
+         }
         
          public static void main(String [] args) {
             int arr[] = new int[6];
