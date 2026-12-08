@@ -10,7 +10,6 @@ public class Largest {
         }
         return largest;
     }
-
     public static void main(String[] args) {
 
         int numbers[] = {1, 2, 6, 3, 5};
