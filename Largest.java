@@ -1,6 +1,7 @@
 public class Largest {
 
     public static int getLargest(int numbers[]) {
+        // Initialize largest with the smallest possible integer value
         int largest = Integer.MIN_VALUE;
         
         for(int i = 0; i < numbers.length; i++) {
