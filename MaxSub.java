@@ -19,7 +19,6 @@ public class MaxSub {
         }
         System.out.println("max Sum = " + maxSum);
     }
-
     public static void main(String [] args) {
         int numbers [] = {2, 3, 7, 9, 12};
         MaxSub(numbers);
