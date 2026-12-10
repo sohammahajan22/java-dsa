@@ -10,7 +10,6 @@ public class Rotated {
         if (arr[mid] == tar) {
             return mid;
         }
-
         // mid on L1
         if(arr[si]<= arr[mid]) {
             //case a : left
