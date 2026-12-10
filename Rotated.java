@@ -3,7 +3,6 @@ public class Rotated {
         if(si > ei) {
             return -1;
         }
-
         //work
         int mid = si + (ei-si)/2; //(si+ei)/2
 
