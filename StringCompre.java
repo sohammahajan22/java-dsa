@@ -13,7 +13,6 @@ public class StringCompre {
               newStr += Count;
 
         }
-
     }
     return newStr;
 }
