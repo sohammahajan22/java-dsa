@@ -18,7 +18,6 @@ public class FriendPairing {
         //return totways;
        
         return FriendPairing(n-1) + (n - 1) * FriendPairing(n - 2);
-
      }
     public static void main(String [] args) {
         int n = 3;
