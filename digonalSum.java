@@ -26,7 +26,6 @@ public class digonalSum {
         sum += matrix[i][matrix.length-i-1];
        }
          return sum;
-
     }
 
     public static void main(String []args) {
