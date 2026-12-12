@@ -17,7 +17,6 @@ public class digonalSum {
        }
        return sum;
     } /* */
-
          //(O(n))
        for(int i=0; i<matrix.length; i++) {
         //pd
