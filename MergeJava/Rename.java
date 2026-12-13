@@ -7,7 +7,7 @@ package MergeJava;
                 Scanner sc = new Scanner(System.in);
                 int income = sc.nextInt();
                 int tax;
-
+                
                 if (income < 500000) {
                     tax = 0;
             }
