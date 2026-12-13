@@ -8,7 +8,6 @@ public class LoopInput {
 
         Scanner sc = new Scanner(System.in);
         int n;
-
         do {
             System.out.println("Enter your number : ");
             n = sc.nextInt();
