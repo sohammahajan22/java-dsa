@@ -10,7 +10,6 @@ public class BinaryOp
 
         System.out.println(5 ^ 2);
     }
-
     
 }
 /* */  /*
