@@ -17,7 +17,6 @@ public class LoopInput {
             }
 
             System.out.println(n);
-
         } while (true);
 
         System.out.println("Loop End!");
