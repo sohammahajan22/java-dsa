@@ -11,7 +11,6 @@ public class OptimizedPower {
         if (n % 2 != 0) {   // odd power
             halfPowerSq = a * halfPowerSq;
         }
-
         return halfPowerSq;
     }
     public static void main(String[] args) {
