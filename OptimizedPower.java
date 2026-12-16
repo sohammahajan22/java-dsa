@@ -14,7 +14,6 @@ public class OptimizedPower {
 
         return halfPowerSq;
     }
-
     public static void main(String[] args) {
         int a = 2;
         int n = 5;
