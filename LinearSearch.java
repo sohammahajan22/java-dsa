@@ -8,7 +8,6 @@ public class LinearSearch {
         }
         return -1;
     }
-
     public static void main(String[] args) {
         int[] numbers = {2, 4, 6, 8, 10, 12, 16};
         int key = 10;
