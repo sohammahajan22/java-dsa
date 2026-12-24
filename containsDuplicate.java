@@ -8,7 +8,7 @@ public class  containsDuplicate {
                 return true;
             }
 
-        }
+        } 
     }
    return false;
     
