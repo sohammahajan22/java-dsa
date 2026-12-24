@@ -9,7 +9,7 @@ public class Subarrayy {
 
                 }
                 System.out.println();
-            }
+            } 
             System.out.println();
         }
     }
