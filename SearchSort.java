@@ -14,7 +14,7 @@ public class SearchSort {
         else {
             row++;
         }
-      }
+      } 
       System.out.println("key not found");
       return false;
     }
