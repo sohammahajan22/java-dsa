@@ -13,7 +13,7 @@ public class NextGreater {
 
            while(!s.isEmpty() && arr[s.peek()] <= arr[i]) {
              //4   s.pop();
-           }
+           } 
 
            //2 if-else
             if(s.isEmpty()) { 
