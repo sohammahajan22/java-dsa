@@ -16,7 +16,7 @@ public class NextGreater {
            }
 
            //2 if-else
-            if(s.isEmpty()) {
+            if(s.isEmpty()) { 
                 nxtGreater[i] = -1;
             } else {
                 nxtGreater[i] = arr[s.peek()];
