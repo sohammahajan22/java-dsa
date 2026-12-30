@@ -16,7 +16,7 @@ public class BinarySearch {
         }
         return -1;
     }
-    public static void main(String []args){
+    public static void main(String []args){ 
         int number[] = {1, 5, 9, 14, 19};
         int key = 19;
 
