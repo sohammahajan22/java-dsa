@@ -11,7 +11,7 @@ public class LoopInput {
         do {
             System.out.println("Enter your number : ");
             n = sc.nextInt();
-
+ 
             if (n % 10 == 0) {
                 break;
             }
